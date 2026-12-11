@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+# 运行期台账与临时文件
+orders.jsonl
+*.log
+/tmp/

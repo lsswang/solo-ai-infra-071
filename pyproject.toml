@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bridge-stress-risk-operator"
+version = "1.0.0"
+description = "挤干高频连采虚高水分的跨江大桥拉索应力风险算子与限载管控台"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools]
+packages = ["bridge_risk"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-ra"
